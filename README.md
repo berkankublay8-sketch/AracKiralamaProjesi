@@ -12,6 +12,7 @@
 ## 📋 İçindekiler
 
 - [Proje Hakkında](#-proje-hakkında)
+- [Tarayıcı demosu](#tarayıcı-demosu)
 - [Geliştirme süreci](#geliştirme-süreci)
 - [Özellikler](#-özellikler)
 - [Kurulum](#-kurulum)
@@ -27,6 +28,14 @@
 Bu proje, C# programlama dili kullanılarak geliştirilmiş bir araç kiralama yönetim sistemidir. Nesne yönelimli programlama (OOP) prensipleri, hata yönetimi ve dosya tabanlı veri kalıcılığı konularını pratikte uygulamak amacıyla tasarlanmıştır.
 
 Sistem, araçları ve rezervasyonları JSON formatında diske kaydederek uygulama kapatılıp açılsa dahi verilerin korunmasını sağlar.
+
+---
+
+## Tarayıcı demosu
+
+**[Vercel’de Araç Kiralama demosunu aç](https://berkan-arac-kiralama-demo-berkan6.vercel.app/)**
+
+Tarayıcı sürümünde araç ekleyebilir, tarihe göre müsaitliği kontrol edebilir, ücreti hesaplayabilir ve örnek rezervasyon oluşturup iptal edebilirsin. Demo kayıtları bu tarayıcıda saklanır. C# konsol sürümünün kurulum adımları aşağıdadır.
 
 ---
 
