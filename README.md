@@ -12,6 +12,7 @@
 ## 📋 İçindekiler
 
 - [Proje Hakkında](#-proje-hakkında)
+- [Geliştirme süreci](#geliştirme-süreci)
 - [Özellikler](#-özellikler)
 - [Kurulum](#-kurulum)
 - [Kullanım](#-kullanım)
@@ -26,6 +27,19 @@
 Bu proje, C# programlama dili kullanılarak geliştirilmiş bir araç kiralama yönetim sistemidir. Nesne yönelimli programlama (OOP) prensipleri, hata yönetimi ve dosya tabanlı veri kalıcılığı konularını pratikte uygulamak amacıyla tasarlanmıştır.
 
 Sistem, araçları ve rezervasyonları JSON formatında diske kaydederek uygulama kapatılıp açılsa dahi verilerin korunmasını sağlar.
+
+---
+
+## Geliştirme süreci
+
+Bu bölüm, çekirdek kaynak dosyaları ve GitHub geçmişine göre uygulamanın teknik aşamalarını anlatır.
+
+1. **Kapsam.** Konsol uygulaması için araç ekleme, tarih aralığına göre müsaitlik sorgulama ve rezervasyon oluşturma akışları belirlendi.
+2. **Veri modeli.** Araç özellikleri `Arac`, araç türleri `AracTipi`, müşteri, tarih ve ücret bilgileri `Rezervasyon` ile modellendi.
+3. **Kiralama kuralları.** `KiralamaServisi` içinde aynı plakanın tekrar eklenmesi ve rezervasyon tarihlerinin çakışması kontrol edildi. Rezervasyon onayından önce tahmini ücret hesaplanıyor.
+4. **Konsol menüsü ve raporlar.** `Program.cs` araç ekleme, müsaitlik sorgulama, rezervasyon, iptal ve rapor işlemlerini bir menüde topladı. Raporlar toplam geliri ve en çok kiralanan aracı gösteriyor.
+5. **Kalıcı kayıt.** Araç ve rezervasyon listeleri Newtonsoft.Json ile diske yazılıp uygulama yeniden açıldığında geri yükleniyor.
+6. **GitHub ve dokümantasyon.** [İlk depo kaydı](https://github.com/berkankublay8-sketch/AracKiralamaProjesi/commit/bc49933bc7552a3cff7cb2069a79f365aefebd27) ve [çekirdek kaynak dosyalarının eklendiği kayıt](https://github.com/berkankublay8-sketch/AracKiralamaProjesi/commit/2b57c395c57dd9f90e3268d3fcac3f9d0b110b62) 19 Aralık 2025 tarihli. Kurulum, örnek kullanım ve sınıf yapısı daha sonra [README’ye eklendi](https://github.com/berkankublay8-sketch/AracKiralamaProjesi/commit/72aa1e6587ed9cd4695bc96045a3d4cd1edf534e).
 
 ---
 
@@ -52,6 +66,13 @@ Sistem, araçları ve rezervasyonları JSON formatında diske kaydederek uygulam
 - [Visual Studio 2019 veya üzeri](https://visualstudio.microsoft.com/) (Community sürümü ücretsizdir)
 - .NET Framework 4.7.2
 - NuGet paket yöneticisi (Visual Studio ile birlikte gelir)
+
+Bu deponun adresiyle klonlamak için:
+
+```bash
+git clone https://github.com/berkankublay8-sketch/AracKiralamaProjesi.git
+cd AracKiralamaProjesi
+```
 
 ### Adım 1 — Projeyi Klonla
 
